@@ -1,0 +1,10 @@
+td, th {
+  padding: 3px;
+  min-width: 180px;
+  max-width: 200px;
+  text-align: left;
+}
+
+input {
+  width: 100%
+}

@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "name": "Максим",
+      "age": 20,
+      "id": "E75Fwi9SWbU"
+    },
+    {
+      "name": "Сергей",
+      "age": 32,
+      "id": "1PKYJX7HENc"
+    },
+    {
+      "id": "uD4FtatvrSc",
+      "name": "Платон",
+      "age": 25
+    },
+    {
+      "id": "qWCC1cdkzuQ",
+      "name": "Даниил",
+      "age": 27
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
